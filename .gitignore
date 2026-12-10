@@ -1,0 +1,26 @@
+# Local app packages and proprietary artifacts
+*.apk
+*.apks
+*.aab
+*.xapk
+*.apkm
+*.obb
+*.so
+*.dex
+*.odex
+*.vdex
+*.bin
+*.elf
+*.xex
+*.log
+.env
+.env.*
+!.env.example
+build/
+dist/
+out/
+.cache/
+__pycache__/
+.pytest_cache/
+.DS_Store
+Thumbs.db
