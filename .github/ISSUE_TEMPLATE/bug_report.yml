@@ -1,0 +1,31 @@
+name: Research/tool issue
+description: Report a reproducible issue in project-owned tools or documentation.
+title: "[Issue]: "
+labels: ["triage"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and tool versions
+    validations:
+      required: true
+  - type: checkboxes
+    id: policy
+    attributes:
+      label: Submission policy
+      options:
+        - label: I have not attached APKs, proprietary assets, credentials, or private user data.
+          required: true
